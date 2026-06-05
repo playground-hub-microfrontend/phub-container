@@ -2,6 +2,12 @@
 
 This workspace contains five separate Vite + React + TypeScript apps wired together with `@originjs/vite-plugin-federation`.
 
+## Remote Applications
+- [phub-admin](https://github.com/playground-hub-microfrontend/phub-admin)
+- [phub-subscription](https://github.com/playground-hub-microfrontend/phub-subscription)
+- [phub-macro](https://github.com/playground-hub-microfrontend/phub-macro)
+- [phub-secret-garden](https://github.com/playground-hub-microfrontend/phub-secret-garden)
+
 ## Projects
 
 - `phub-container` - host shell on port `5000`
